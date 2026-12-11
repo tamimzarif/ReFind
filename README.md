@@ -180,7 +180,7 @@ Through this project, we explored class design, object management, inheritance, 
   <b>✨ Developed by ✨</b>
 </p>
 
-<h3 align="center">Tamim Zarif</h3>
+<h3 align="center">Zarif Tahmid Tamim</h3>
 
 <p align="center">
   🎓 Computer Science & Engineering<br/>
