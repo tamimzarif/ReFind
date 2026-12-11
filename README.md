@@ -174,24 +174,37 @@ Through this project, we explored class design, object management, inheritance, 
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Development Team & Special Thanks
 
-<p align="center">
-  <b>✨ Developed by ✨</b>
-</p>
+ReFind was made possible through collaboration, dedication, and teamwork.
 
-<h3 align="center">Zarif Tahmid Tamim</h3>
+### 🚀 Developer
 
-<p align="center">
-  🎓 Computer Science & Engineering<br/>
-  Daffodil International University 🇧🇩
-</p>
+\<p align="center">   \<b>Tamim Zarif\</b>\<br/>   \<sub>Lead Developer & Project Development\</sub> \</p>
 
-<p align="center">
-  <a href="https://github.com/">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+### 🤝 Special Thanks
+
+We would like to express our sincere gratitude to everyone who contributed, supported, and helped make this project possible.
+
+| Name                     | Contribution |
+| ------------------------ | ------------ |
+| **Zarif Tahmid Tamim**   | Developer    |
+| **Yousha Ahmad**         | Team Member  |
+| **Md. Ahsan Kadir Emon** | Team Member  |
+| **Prottasha Bormon**     | Team Member  |
+| **Sabiqun Nahar Tiza**   | Team Member  |
+
+\<p align="center">
+&#x20; ❤️ A big thank you to all team members for their valuable contributions and support.
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>Built with ❤️, Java ☕ & Teamwork.\</b>\<br/>
+&#x20; \<i>ReFind — Lost Today, Found Tomorrow. 🔎\</i>
+\</p>
+
 
 ---
 
